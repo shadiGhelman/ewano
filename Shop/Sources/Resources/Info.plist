@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>UIAppFonts</key>
+	<array>
+		<string>Qs_Iranyekan bold.ttf</string>
+		<string>Qs_Iranyekan.ttf</string>
+		<string>Qs_Iranyekan medium.ttf</string>
+		<string>Qs_Iranyekan light.ttf</string>
+		<string>Qs_Iranyekan thin.ttf</string>
+		<string>Qs_Iranyekan extrabold.ttf</string>
+		<string>Qs_Iranyekan black.ttf</string>
+		<string>Qs_Iranyekan extrablack.ttf</string>
+	</array>
+	<key>CFBundleLocalizations</key>
+	<array>
+		<string>fa</string>
+	</array>
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsArbitraryLoads</key>
+		<true/>
+	</dict>
+	<key>UIApplicationSceneManifest</key>
+	<dict>
+		<key>UIApplicationSupportsMultipleScenes</key>
+		<false/>
+		<key>UISceneConfigurations</key>
+		<dict>
+			<key>UIWindowSceneSessionRoleApplication</key>
+			<array>
+				<dict>
+					<key>UISceneConfigurationName</key>
+					<string>Default Configuration</string>
+					<key>UISceneDelegateClassName</key>
+					<string>$(PRODUCT_MODULE_NAME).SceneDelegate</string>
+					<key>UISceneStoryboardFile</key>
+					<string>Main</string>
+				</dict>
+			</array>
+		</dict>
+	</dict>
+</dict>
+</plist>

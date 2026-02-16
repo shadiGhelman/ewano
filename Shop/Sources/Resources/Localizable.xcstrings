@@ -1,0 +1,76 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "action_view_all" : {
+      "localizations" : {
+        "fa" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مشاهده همه"
+          }
+        }
+      }
+    },
+    "delete" : {
+      "localizations" : {
+        "fa" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "حذف"
+          }
+        }
+      }
+    },
+    "recent_searches" : {
+      "localizations" : {
+        "fa" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "جستجوهای اخیر"
+          }
+        }
+      }
+    },
+    "search_placeholder" : {
+      "localizations" : {
+        "fa" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "جستجو فروشگاه یا برند... "
+          }
+        }
+      }
+    },
+    "section_faq" : {
+      "localizations" : {
+        "fa" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ممکنه براتون سوال پیش بیاد"
+          }
+        }
+      }
+    },
+    "section_online_shops" : {
+      "localizations" : {
+        "fa" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "فروشگاه های آنلاین"
+          }
+        }
+      }
+    },
+    "section_yalda" : {
+      "localizations" : {
+        "fa" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "دورهمی یلدا با اوانو"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}
