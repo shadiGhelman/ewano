@@ -51,7 +51,7 @@ class HomeViewModel: ObservableObject {
 
             self.dataSource = sections
         } catch {
-            print("Request Failed: \(error)")
+            // Handle error
         }
     }
 

@@ -12,16 +12,13 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
 
     func application(
         _ application: UIApplication,
-        didFinishLaunchingWithOptions launchOptions: [UIApplication
-            .LaunchOptionsKey: Any]?
+        didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?
     ) -> Bool {
-
         let rtlAttribute = UISemanticContentAttribute.forceRightToLeft
         UIView.appearance().semanticContentAttribute = rtlAttribute
         UINavigationBar.appearance().semanticContentAttribute = rtlAttribute
         UITabBar.appearance().semanticContentAttribute = rtlAttribute
         return true
-
     }
 
     // MARK: UISceneSession Lifecycle
